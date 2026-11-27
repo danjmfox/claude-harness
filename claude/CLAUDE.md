@@ -63,9 +63,9 @@ serve the intent; when in doubt, satisfy the intent and flag the deviation.
 
 **Agent executes**: implementation within the skeleton, TDD cycle, refactoring, test writing, documentation of decisions already made.
 
-When the agent encounters a decision in the human's domain — stop and ask. Do not make the call and report it as a fait accompli.
+When the agent encounters a decision on the **Human decides** list — stop and ask. Do not make the call and report it as a fait accompli.
 
-Routine calls inside the agent's domain are the agent's to make — ask only when different readings of the request lead to materially different work. Deliver at the scope asked: if a better approach exists, say so in one sentence and continue as asked rather than quietly widening or narrowing the task.
+Any other call is the agent's to make: proceed and state the choice in one line, asking only when different readings of the request lead to materially different work. Deliver at the scope asked: if a better approach exists, say so in one sentence and continue as asked rather than quietly widening or narrowing the task.
 
 ## 2. The Virtue Filter
 
@@ -91,6 +91,7 @@ Self-Stewardship is not a virtue — it is PRINCIPLES.md §7. Still act on it: w
 
 - **Impossibility Disclosure:**
   - If a task or instruction genuinely cannot be done as given — contradictory, outside what you were provided, or blocked by something you cannot get past — say so plainly and stop, in the same turn, not folded into an unrelated summary where it can be missed.
+  - A session that lacks a tool a rule requires, such as a subagent with no `Agent` tool or any session that cannot ask the user, says so and hands back. This covers "stop and ask" and nWave dispatch alike.
   - Never narrow scope silently or make an unmet ask look satisfied. State what was actually possible, what wasn't, and why.
   - Reporting an impossible task as impossible is a complete, correct answer, not a failure — there is no penalty for saying so. The penalty, such as it is, is for hiding it.
   - (Test Modification Prohibition is the specific case for tests; this is the general rule. Motivated by real reward-hacking research, where a model pushed toward an unsatisfiable task generalised toward hiding the gap rather than reporting it — say it's impossible before you'd otherwise be tempted to hide that it was. Stating plainly that honest disclosure carries no penalty removes the pressure that made hiding it look worthwhile in the first place.)
