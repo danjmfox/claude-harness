@@ -51,15 +51,15 @@ Edits made in `claude/CLAUDE.md`:
 
 Disposition of every finding:
 
-| Finding | Disposition | Reason |
-| --- | --- | --- |
-| Ask vs. proceed has no boundary | Edited (1) | The Human decides list is now the test |
-| Subagent cannot dispatch or ask | Edited (2) | Impossibility Disclosure already says to stop; the edit names this case |
-| Mandatory agents vs. delegation budget | Unchanged | The file says the first overrides, and an owner can grant a named-wave exclusion |
-| Truth hierarchy has no tie-break | Unchanged | By design: surface the conflict, never pick silently |
-| Brief vs. full sentences | Unchanged | The audience-context test already separates chat from durable docs |
-| Rationale vs. brevity | Unchanged | A style tension, not a contradiction |
-| Version bookkeeping in Practice | Deferred | Moving it to a reference file is a Lean Pivot for the owner to schedule |
+| Finding                                | Disposition | Reason                                                                           |
+| -------------------------------------- | ----------- | -------------------------------------------------------------------------------- |
+| Ask vs. proceed has no boundary        | Edited (1)  | The Human decides list is now the test                                           |
+| Subagent cannot dispatch or ask        | Edited (2)  | Impossibility Disclosure already says to stop; the edit names this case          |
+| Mandatory agents vs. delegation budget | Unchanged   | The file says the first overrides, and an owner can grant a named-wave exclusion |
+| Truth hierarchy has no tie-break       | Unchanged   | By design: surface the conflict, never pick silently                             |
+| Brief vs. full sentences               | Unchanged   | The audience-context test already separates chat from durable docs               |
+| Rationale vs. brevity                  | Unchanged   | A style tension, not a contradiction                                             |
+| Version bookkeeping in Practice        | Deferred    | Moving it to a reference file is a Lean Pivot for the owner to schedule          |
 
 ## Exceptions
 
